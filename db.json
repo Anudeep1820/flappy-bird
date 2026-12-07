@@ -105,12 +105,12 @@
     {
       "sessionId": "sess_1796383016115_nmgukw",
       "playerName": "CSD 1",
-      "device": "Android Mobile",
+      "device": "Linux Desktop",
       "browser": "Chrome",
       "resolution": "360x691",
-      "isMobile": true,
+      "isMobile": false,
       "firstSeen": "2026-12-04T11:16:57.673Z",
-      "lastSeen": "2026-12-07T06:40:05.584Z",
+      "lastSeen": "2026-12-07T17:19:37.365Z",
       "gamesPlayed": 5,
       "highestScore": 56
     },
