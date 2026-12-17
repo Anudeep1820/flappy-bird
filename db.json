@@ -79,6 +79,18 @@
   ],
   "sessions": [
     {
+      "sessionId": "sess_1797518117304_8bmh74",
+      "playerName": "Guest",
+      "device": "Mac Desktop",
+      "browser": "Safari",
+      "resolution": "1324x781",
+      "isMobile": false,
+      "firstSeen": "2026-12-17T14:35:18.224Z",
+      "lastSeen": "2026-12-17T14:35:18.224Z",
+      "gamesPlayed": 1,
+      "highestScore": 0
+    },
+    {
       "sessionId": "sess_1796625308814_zzgx14",
       "playerName": "Guest",
       "device": "Android Mobile",
